@@ -1,4 +1,4 @@
-// Dropdown behaviour for the nav — works without JS too (native <details>),
+// Dropdown behaviour for the nav - works without JS too (native <details>),
 // this just adds outside-click close, Escape close, and close-on-navigate.
 
 document.querySelectorAll("details.nav-dropdown").forEach((dropdown) => {
