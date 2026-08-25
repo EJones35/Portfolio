@@ -1,50 +1,108 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-	<link rel="stylesheet" href="style.css">
-	<script src="script.js" defer></script>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<link href="https://fonts.googleapis.com/css2?family=Exo+2&display=swap">
-	
-	<title>Theatre Shows | Developer Portfolio</title>
-	</head>
+	<title>Theatre | Ethan Jones</title>
+	<meta name="description" content="Theatre credits and technical work by Ethan Jones — performing in school musicals and youth theatre, and operating lights.">
+	<meta property="og:title" content="Theatre | Ethan Jones">
+	<meta property="og:description" content="Performing credits and technical theatre work — school musicals, youth theatre and the light board.">
+	<meta property="og:type" content="website">
+	<meta name="theme-color" content="#05070f">
+	<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3Cpath%20fill='%234cc9f0'%20d='M12%201l2.6%208.4L23%2012l-8.4%202.6L12%2023l-2.6-8.4L1%2012l8.4-2.6z'/%3E%3C/svg%3E">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,400;0,600;0,700;1,400&family=Orbitron:wght@500;700;900&display=swap">
+	<link rel="stylesheet" href="style.css">
+	<script src="script.js" defer></script>
+</head>
 <body>
-	<header>
-		<h1>Ethan Jones</h1>
-		<p>Python & Web Developer</p>
-		</header>
-	<div class="nav">
-		<nav class="general">
-			<a href="index.html"><strong>Home</strong></a>
-			<details id="dropdown" class="dropdown">
-				<summary><strong>Experience ↓</strong></summary>
-				<div class="dropdown-menu">
-					<a href="index.html#experience">All Experience</a>
-					<details id="theatre-shows-dropdown" class="roles-dropdown">
-						<summary><strong>Theatre Shows ↓</strong></summary>
-							<div class="roles-dropdown-menu">
-								<a href="theatre-shows.html">All Shows</a>
-								<a href="theatre-shows.html#the-addams-family-musical">The Addams Family Musical</a>
-							</div>
-						</details>
-				</div>
-			</details>
-			<a href="#about"><strong>About</strong></a>
-		</nav>
-	</div>
-	<main>
-		<section id="the-addams-family-musical" class="general-card">
-			<h2>The Addams Family Musical</h2>
-				<h3>General Information</h3>
-					<p>On Thursday 2nd July to Saturday 4th July 2026 from 7pm-9:30pm, I performed in The Addams Family Musical as an encestor.</p>
-					<p>The ancestors are the ensemble, only interacting with the Addams for the majority of the show.</p>
-					<p>The show was performed at Brighton Hill Community School's theatre.</p>
-			</section>
+	<a class="skip-link" href="#main">Skip to content</a>
+
+	<header class="site-nav">
+		<div class="site-nav-inner">
+			<a class="brand" href="index.html"><span class="sigil" aria-hidden="true">✦</span>ETHAN&nbsp;JONES</a>
+			<nav class="nav-links" aria-label="Main navigation">
+				<a href="index.html">Home</a>
+				<details class="nav-dropdown">
+					<summary>Experience</summary>
+					<div class="dropdown-menu">
+						<a href="index.html#experience">All Experience</a>
+						<a href="theatre-shows.html" aria-current="page">Theatre Shows</a>
+						<a href="index.html#operations">Crew Operations</a>
+					</div>
+				</details>
+				<a href="projects.html">Projects</a>
+				<a href="index.html#skills">Skills</a>
+				<a href="index.html#about">About</a>
+			</nav>
+		</div>
+	</header>
+
+	<section class="page-hero">
+		<p class="kicker">// Stage &amp; Tech</p>
+		<h1>Theatre</h1>
+		<p class="tagline">Acting credits and technical work — from ensemble ancestor to lead roles to the light board.</p>
+	</section>
+
+	<main id="main">
+		<section id="the-addams-family-musical" class="section">
+			<article class="card">
+				<span class="badge">Performed</span>
+				<h3 style="margin-top: 10px;">The Addams Family Musical</h3>
+				<p><strong>Role:</strong> Ancestor (ensemble)</p>
+				<p class="meta">Thursday 2nd – Saturday 4th July 2026 · evening performances · Brighton Hill Community School theatre</p>
+				<p>The ancestors are the show's ensemble — on stage through the numbers, haunting the ballads, and only crossing paths with the Addams family themselves for most of the night. Three evening performances across a July weekend.</p>
+			</article>
+		</section>
+
+		<section id="romeo-and-juliet" class="section" style="padding-top: 0;">
+			<article class="card">
+				<span class="badge">Performed &amp; Operated</span>
+				<h3 style="margin-top: 10px;">Romeo &amp; Juliet — NPA Show-in-a-Day</h3>
+				<p><strong>Role:</strong> Tybalt · <strong>Also:</strong> Lighting operator</p>
+				<p class="meta">Sunday 24th August 2026 · rehearsed and performed in a single day · New Projects Association youth theatre</p>
+				<p>A show-in-a-day: cast in the morning, script in hand, lights up by late afternoon. I played Tybalt — the Capulet who refuses to let a grudge die — <em>and</em> ran the lighting rig for the performance. Double duty backstage and onstage.</p>
+			</article>
+		</section>
+
+		<section id="a-quest-for-arthur" class="section" style="padding-top: 0;">
+			<article class="card">
+				<span class="badge">First Lead</span>
+				<h3 style="margin-top: 10px;">A Quest For Arthur</h3>
+				<p><strong>Role:</strong> Lead</p>
+				<p class="meta">Year 6 production</p>
+				<p>My first lead role: onstage in all fifteen scenes, with lines in fourteen of them. This is the show that turned drama from "a class I enjoyed" into "a thing I do".</p>
+			</article>
+		</section>
+
+		<section id="technical" class="section" style="padding-top: 0;">
+			<p class="kicker">// Behind the Panel</p>
+			<h2 class="section-title">Technical Theatre</h2>
+			<div class="grid grid-2">
+				<article class="card">
+					<h3>Lighting</h3>
+					<p>Operated the lighting rig for the NPA Romeo &amp; Juliet show-in-a-day — cueing alongside the action while also performing in it.</p>
+					<p class="meta">Next target: more board time, and getting onto sound.</p>
+				</article>
+				<article class="card">
+					<h3>Ongoing</h3>
+					<p>Drama ambassador at school · weekly Drama Club · regular show-in-a-day events with NPA, the local youth theatre company.</p>
+					<p class="meta">The control-room side of theatre is where the coding brain and the stage brain shake hands.</p>
+				</article>
+			</div>
+		</section>
 	</main>
 
-	<footer>
-	<p>© 2026 Ethan Jones</p>
+	<footer class="site-footer">
+		<span class="footer-sigil" aria-hidden="true">✦ ✦ ✦</span>
+		<div class="footer-links">
+			<a href="https://github.com/EJones35" target="_blank" rel="noopener">GitHub</a>
+			<a href="https://gist.github.com/EJones35" target="_blank" rel="noopener">Gists</a>
+			<a href="projects.html">Projects</a>
+			<a href="index.html">Home</a>
+		</div>
+		<p>© 2026 Ethan Jones · Built by hand with HTML, CSS and JavaScript</p>
 	</footer>
 </body>
 </html>

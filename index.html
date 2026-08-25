@@ -1,83 +1,158 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-	<link rel="stylesheet" href="style.css">
-	<script src="script.js" defer></script>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<link href="https://fonts.googleapis.com/css2?family=Exo+2&display=swap">
-	
 	<title>Ethan Jones | Developer Portfolio</title>
-	</head>
+	<meta name="description" content="Portfolio of Ethan Jones — student developer working in Python, Godot and web tech, with theatre credits from school musicals to space-bridge simulators.">
+	<meta property="og:title" content="Ethan Jones | Developer Portfolio">
+	<meta property="og:description" content="Student developer — Python, Godot, web tech, Minecraft systems. Also onstage, or running the light board.">
+	<meta property="og:type" content="website">
+	<meta name="theme-color" content="#05070f">
+	<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%3E%3Cpath%20fill='%234cc9f0'%20d='M12%201l2.6%208.4L23%2012l-8.4%202.6L12%2023l-2.6-8.4L1%2012l8.4-2.6z'/%3E%3C/svg%3E">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,400;0,600;0,700;1,400&family=Orbitron:wght@500;700;900&display=swap">
+	<link rel="stylesheet" href="style.css">
+	<script src="script.js" defer></script>
+</head>
 <body>
-	<header>
-		<h1>Ethan Jones</h1>
-		<p>Python & Web Developer</p>
-		</header>
-	<div class="nav">
-		<nav class="general">
-			<a href="index.html"><strong>Home</strong></a>
-			<details id="dropdown" class="dropdown">
-				<summary><strong>Experience ↓</strong></summary>
-				<div class="dropdown-menu">
-					<a href="index.html#experience">All Experience</a>
-					<details id="theatre-shows-dropdown" class="roles-dropdown">
-						<summary><strong>Theatre Shows ↓</strong></summary>
-							<div class="roles-dropdown-menu">
-								<a href="theatre-shows.html">All Shows</a>
-								<a href="theatre-shows.html#the-addams-family-musical">The Addams Family Musical</a>
-							</div>
-						</details>
-				</div>
-			</details>
-			<a href="#about"><strong>About</strong></a>
-			<a href="#skills"><strong>Skills</strong></a>
-			<a href="#projects"><strong>Projects</strong></a>
-		</nav>
-	</div>
+	<a class="skip-link" href="#main">Skip to content</a>
 
-	<main>
-		<section id="about" class="general-card">
-			<h2>About</h2>
-			<p>I am a developer working with: Python, Godot, HTML, Javascript, CSS and Lua.</p>
-			<a href="https://gist.github.com/EJones35" target="_blank" rel="noopener">Gists</a>
+	<header class="site-nav">
+		<div class="site-nav-inner">
+			<a class="brand" href="index.html"><span class="sigil" aria-hidden="true">✦</span>ETHAN&nbsp;JONES</a>
+			<nav class="nav-links" aria-label="Main navigation">
+				<a href="index.html" aria-current="page">Home</a>
+				<details class="nav-dropdown">
+					<summary>Experience</summary>
+					<div class="dropdown-menu">
+						<a href="index.html#experience">All Experience</a>
+						<a href="theatre-shows.html">Theatre Shows</a>
+						<a href="index.html#operations">Crew Operations</a>
+					</div>
+				</details>
+				<a href="projects.html">Projects</a>
+				<a href="index.html#skills">Skills</a>
+				<a href="index.html#about">About</a>
+			</nav>
+		</div>
+	</header>
+
+	<section class="hero">
+		<p class="kicker">// Developer · Performer · Space-Sim Crew</p>
+		<h1>Ethan Jones</h1>
+		<p class="tagline">I build games, tools and immersive systems — and occasionally take the bridge of a starship.</p>
+		<div class="hero-actions">
+			<a class="btn btn-primary" href="projects.html">View Projects</a>
+			<a class="btn btn-ghost" href="https://github.com/EJones35" target="_blank" rel="noopener">GitHub</a>
+		</div>
+	</section>
+
+	<main id="main">
+		<section id="about" class="section">
+			<p class="kicker">01 // About</p>
+			<h2 class="section-title">About</h2>
+			<div class="grid grid-2">
+				<div>
+					<p>I'm a UK-based student developer and performer. I started coding in Scratch aged seven; these days Python is my main language, with Godot, Lua, web tech and Minecraft command systems close behind. I like making things that are interactive, practical or immersive — tools, games, control systems — rather than just using what other people have built.</p>
+					<p>Theatre is the other half: I act, and I'm just as happy behind the panel running lights. What pulls me most is where it all overlaps — immersive experiences where programming, design and storytelling meet.</p>
+				</div>
+				<div class="card">
+					<h3>Quick Facts</h3>
+					<ul class="facts">
+						<li><strong>Main language:</strong> Python</li>
+						<li><strong>Where it started:</strong> Scratch, age 7</li>
+						<li><strong>Current platforms:</strong> Godot, Minecraft datapacks, the web</li>
+						<li><strong>Off-hours:</strong> Onstage, or running the light board</li>
+					</ul>
+				</div>
+			</div>
 		</section>
-		<section id="experience" class="general-card">
-			<h2>Experience</h2>
-			<h3>Theatre</h3>
-			<article class="card">
-				<h4>The Addams Family Musical</h4>
-				<p><strong>Role: </strong>Ancestor</p>
-				<p><strong>Dates: </strong>Thursday 2nd July-Saturday 4th July 2026, 7-9:30pm</p>
-				<a href="theatre-shows.html#the-addams-family-musical">Expanded View</a>
-			</article>
+
+		<section id="skills" class="section">
+			<p class="kicker">02 // Skills</p>
+			<h2 class="section-title">Skills</h2>
+			<div class="grid grid-3">
+				<article class="card">
+					<h3>Languages</h3>
+					<p><strong>Python</strong> — my main language of choice.</p>
+					<p><strong>GDScript</strong> — game logic in Godot.</p>
+					<p><strong>Lua</strong> &amp; <strong>C++</strong> (basics).</p>
+					<p><strong>HTML / CSS / JavaScript</strong> — hand-built sites like this one.</p>
+					<p><strong>Scratch</strong> — where it all started.</p>
+				</article>
+				<article class="card">
+					<h3>Engines &amp; Platforms</h3>
+					<p><strong>Godot</strong> — 2D/3D games and interactive tools.</p>
+					<p><strong>Minecraft: Java Edition</strong> — commands, datapacks, scoreboards, redstone and particle displays; systems that feel like real technology.</p>
+					<p><strong>GitHub Pages</strong> — hosting for this site and my guides.</p>
+				</article>
+				<article class="card">
+					<h3>Exploring</h3>
+					<p><strong>Local AI</strong> — running local models with Ollama.</p>
+					<p><strong>Automation</strong> — small scripts and tools that do boring things for me.</p>
+					<p><strong>Immersive interfaces</strong> — control panels inspired by starship bridges and sci-fi command centres.</p>
+				</article>
+			</div>
 		</section>
-		<section id="skills" class="general-card">
-			<h2>Skills</h2>
-			<h3>Coding</h3>
-			<h4>Languages</h4>
-			<h4>Python</h4>
-			<p>My main language of choice.</p>
+
+		<section id="experience" class="section">
+			<p class="kicker">03 // Experience</p>
+			<h2 class="section-title">Experience</h2>
+			<div class="grid grid-2">
+				<article class="card">
+					<h3>Theatre</h3>
+					<h4>The Addams Family Musical — Ancestor (ensemble)</h4>
+					<p class="meta">Brighton Hill Community School theatre · July 2026</p>
+					<h4>Romeo &amp; Juliet — Tybalt &amp; lighting operator</h4>
+					<p class="meta">NPA show-in-a-day · August 2026</p>
+					<h4>A Quest For Arthur — Lead role</h4>
+					<p class="meta">Year 6 production · onstage in all 15 scenes, lines in 14</p>
+					<p style="margin-top: 16px;"><a class="text-link" href="theatre-shows.html">Full theatre history →</a></p>
+				</article>
+				<article class="card" id="operations">
+					<h3>Crew Operations</h3>
+					<h4>Bridge Command — UCS Havock</h4>
+					<p class="meta">Comms Officer — Operation Mendicant · April 2025</p>
+					<p class="meta">Captain — Operation Eurydice · February 2026 <span class="badge badge-gold">Diplomacy Medal</span></p>
+					<h4>SXP (EmptyEpsilon) — "Mercer"</h4>
+					<p class="meta">Sub Lieutenant, UFN Fleet Operations · five missions <span class="badge">Star of Command</span></p>
+					<p style="margin-top: 16px;" class="meta">Live-action and virtual starship-bridge simulators: communications, command, and keeping a crew talking when it matters.</p>
+				</article>
+			</div>
 		</section>
-		<section id="projects" class="general-card">
-			<h2>Projects</h2>
-			<article class="card">
-				<h3>Bridge Command Handbook</h3>
-				<p>A handbook for Bridge Command.</p>
-				<p>Currently shows 8/14 roles and a "Coming Soon" page for the dictionary.</p>
-				<a href="https://ejones35.github.io/Bridge-Command-Handbook//" target="_blank" rel="noopener">Project Link</a>
-			</article>
-			<article class="card">
-				<h3>EmptyEpsilon 101</h3>
-				<p>A beginners guide to EmptyEpsilon.</p>
-				<p>Currently shows a template for the roles.</p>
-				<a href="https://ejones35.github.io/EmptyEpsilon-101//" target="_blank" rel="noopener">Project Link</a>
-			</article>
+
+		<section id="projects" class="section">
+			<p class="kicker">04 // Projects</p>
+			<h2 class="section-title">Featured Projects</h2>
+			<div class="grid grid-2">
+				<article class="card">
+					<span class="badge">In Progress</span>
+					<h3 style="margin-top: 10px;">Bridge Command Handbook</h3>
+					<p>A living reference handbook for Bridge Command — one page per crew role, covering what each station does and how to run it. Currently 8 of 14 roles published; dictionary coming soon.</p>
+					<a class="text-link" href="https://ejones35.github.io/Bridge-Command-Handbook/" target="_blank" rel="noopener">Open the handbook →</a>
+				</article>
+				<article class="card">
+					<span class="badge">In Progress</span>
+					<h3 style="margin-top: 10px;">EmptyEpsilon 101</h3>
+					<p>A beginner's guide to EmptyEpsilon, the open-source starship-bridge simulator — station-by-station primers so new players can pick a seat and be useful fast.</p>
+					<a class="text-link" href="https://ejones35.github.io/EmptyEpsilon-101/" target="_blank" rel="noopener">Read the guide →</a>
+				</article>
+			</div>
+			<p class="center"><a class="btn btn-ghost" href="projects.html">All Projects</a></p>
 		</section>
 	</main>
 
-	<footer>
-	<p>© 2026 Ethan Jones</p>
+	<footer class="site-footer">
+		<span class="footer-sigil" aria-hidden="true">✦ ✦ ✦</span>
+		<div class="footer-links">
+			<a href="https://github.com/EJones35" target="_blank" rel="noopener">GitHub</a>
+			<a href="https://gist.github.com/EJones35" target="_blank" rel="noopener">Gists</a>
+			<a href="theatre-shows.html">Theatre</a>
+			<a href="projects.html">Projects</a>
+		</div>
+		<p>© 2026 Ethan Jones · Built by hand with HTML, CSS and JavaScript</p>
 	</footer>
 </body>
 </html>
