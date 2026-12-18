@@ -15,6 +15,7 @@
 	--accent: #4cc9f0;
 	--accent-bright: #7dd3fc;
 	--gold: #ffd166;
+	--green: #52e5b8;
 	--ink-on-accent: #04101c;
 	--glow: rgba(76, 201, 240, 0.22);
 }
@@ -433,6 +434,11 @@ details.nav-dropdown > summary::after {
 .badge-gold {
 	border-color: rgba(255, 209, 102, 0.55);
 	color: var(--gold);
+}
+
+.badge-green {
+	border-color: rgba(82, 229, 184, 0.55);
+	color: var(--green);
 }
 
 .chip-list {
